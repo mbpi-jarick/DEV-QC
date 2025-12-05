@@ -1,0 +1,10 @@
+PyQt6
+dbfread
+pandas
+SQLAlchemy
+qtawesome
+holidays
+numpy
+psycopg2-binary
+matplotlib
+openpyxl
